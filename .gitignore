@@ -1,0 +1,20 @@
+# Bases de datos y archivos sensibles (no se suben a GitHub)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-journal
+
+# Documentos pesados
+*.pdf
+
+# Logs y variables de entorno
+*.log
+.env
+
+# Artefactos de Python
+__pycache__/
+*.pyc
+
+# Artefactos de Jupyter
+.ipynb_checkpoints/

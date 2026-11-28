@@ -1,0 +1,10 @@
+# Dependencias del proyecto final de Redes Neuronales (MLP)
+# Instalar con:  pip install -r requirements.txt
+# En Google Colab ya están casi todas preinstaladas.
+
+tensorflow
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
